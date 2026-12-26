@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "last_updated": "2026-09-28",
+  "version": 6,
+  "last_updated": "2026-12-26",
   "categories": [
     {
       "key": "ctg_area",
@@ -137,12 +137,7 @@
               "number": "01769726319",
               "icon": "ships_gangway"
             },
-            {
-              "id": "ctg_ships_gangway_bns_adomya_01769726359",
-              "name": "BNS ADOMYA",
-              "number": "01769726359",
-              "icon": "ships_gangway"
-            },
+
             {
               "id": "ctg_ships_gangway_bns_atondro_01769726379",
               "name": "BNS ATONDRO",
@@ -150,11 +145,12 @@
               "icon": "ships_gangway"
             },
             {
-              "id": "ctg_ships_gangway_bns_surma_01769726569",
-              "name": "BNS SURMA",
-              "number": "01769726569",
+              "id": "ctg_ships_gangway_bns_s_mohibullah_01769726359",
+              "name": "BNS S/MOHIBULLAH",
+              "number": "01769726359",
               "icon": "ships_gangway"
             },
+
             {
               "id": "ctg_ships_gangway_bns_jamuna_01769726559",
               "name": "BNS JAMUNA",
@@ -221,12 +217,7 @@
               "number": "01769722474",
               "icon": "ships_gangway"
             },
-            {
-              "id": "ctg_ships_gangway_bns_tallashi_01769xxxxxx",
-              "name": "BNS TALLASHI",
-              "number": "01769XXXXXX",
-              "icon": "ships_gangway"
-            },
+
             {
               "id": "ctg_ships_gangway_bns_agradoot_01769xxxxxx",
               "name": "BNS AGRADOOT",
@@ -3244,16 +3235,11 @@
               "number": "01769794569",
               "icon": "ships_gangway"
             },
+
             {
-              "id": "kln_ships_gangway_bns_meghna_01769796249",
-              "name": "BNS MEGHNA",
-              "number": "01769796249",
-              "icon": "ships_gangway"
-            },
-            {
-              "id": "kln_ships_gangway_bns_jamuna_01769796259",
-              "name": "BNS JAMUNA",
-              "number": "01769796259",
+              "id": "kln_ships_gangway_bns_adomya_01769794679",
+              "name": "BNS ADOMYA",
+              "number": "01769794679",
               "icon": "ships_gangway"
             },
             {
@@ -3269,17 +3255,30 @@
               "icon": "ships_gangway"
             },
             {
+              "id": "kln_ships_gangway_bns_meghna_01769796249",
+              "name": "BNS MEGHNA",
+              "number": "01769796249",
+              "icon": "ships_gangway"
+            },
+            {
+              "id": "kln_ships_gangway_bns_jamuna_01769796259",
+              "name": "BNS JAMUNA",
+              "number": "01769796259",
+              "icon": "ships_gangway"
+            },
+            {
+              "id": "kln_ships_gangway_bns_surma_01769726569",
+              "name": "BNS SURMA",
+              "number": "01769726569",
+              "icon": "ships_gangway"
+            },
+            {
               "id": "kln_ships_gangway_bns_s_akter_uddin_01769794689",
               "name": "BNS S/AKTER UDDIN",
               "number": "01769794689",
               "icon": "ships_gangway"
             },
-            {
-              "id": "kln_ships_gangway_bns_s_mohibullah_01769726359",
-              "name": "BNS S/MOHIBULLAH",
-              "number": "01769726359",
-              "icon": "ships_gangway"
-            },
+
             {
               "id": "kln_ships_gangway_bns_salam_01769784519",
               "name": "BNS SALAM",
@@ -3299,9 +3298,9 @@
               "icon": "ships_gangway"
             },
             {
-              "id": "kln_ships_gangway_bns_tista_01769784539",
-              "name": "BNS TISTA",
-              "number": "01769784539",
+              "id": "kln_ships_gangway_bns_tallashi_01769xxxxxx",
+              "name": "BNS TALLASHI",
+              "number": "01769XXXXXX",
               "icon": "ships_gangway"
             },
             {
